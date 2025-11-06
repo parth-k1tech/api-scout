@@ -4,11 +4,11 @@ API Scout is a powerful tool for discovering, testing, and visualizing REST APIs
 
 ## Features
 
-- 🔍 API Discovery: Automatically scan and detect REST APIs
-- 🧪 API Testing: Create, save, and run API tests
-- 📊 API Visualization: Generate interactive API documentation
-- 🚀 Quick Testing: Test endpoints with a simple interface
-- 📝 Documentation Generation: Auto-generate API documentation
+- API Discovery: Automatically scan and detect REST APIs
+- API Testing: Create, save, and run API tests
+- API Visualization: Generate interactive API documentation
+- Quick Testing: Test endpoints with a simple interface
+- Documentation Generation: Auto-generate API documentation
 
 ## Installation
 
